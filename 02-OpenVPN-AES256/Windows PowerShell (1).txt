@@ -1,0 +1,356 @@
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+Install the latest PowerShell for new features and improvements! https://aka.ms/PSWindows
+
+PS C:\Users\\Downloads\\iperf3.22.1> .\iperf3.exe -c 192.168.20.10  -u -b 100M -t 60 -i 1 | Tee-Object udp-aes256-01.txt
+
+Connecting to host 192.168.20.10, port 5201
+[  4] local 192.168.10.10 port 51586 connected to 192.168.20.10 port 5201
+[ ID] Interval           Transfer     Bitrate         Total Datagrams
+[  4]   0.00-1.01   sec  11.4 MBytes  94.9 Mbits/sec  8595
+[  4]   1.01-2.01   sec  11.4 MBytes  95.3 Mbits/sec  8562
+[  4]   2.01-3.00   sec  11.2 MBytes  95.3 Mbits/sec  8413
+[  4]   3.00-4.01   sec  11.4 MBytes  95.3 Mbits/sec  8578
+[  4]   4.01-5.01   sec  11.4 MBytes  95.3 Mbits/sec  8567
+[  4]   5.01-6.01   sec  11.4 MBytes  95.3 Mbits/sec  8575
+[  4]   6.01-7.00   sec  11.2 MBytes  95.3 Mbits/sec  8446
+[  4]   7.00-8.01   sec  11.4 MBytes  95.3 Mbits/sec  8551
+[  4]   8.01-9.01   sec  11.4 MBytes  95.3 Mbits/sec  8557
+[  4]   9.01-10.00  sec  11.3 MBytes  95.3 Mbits/sec  8453
+[  4]  10.00-11.01  sec  11.4 MBytes  95.3 Mbits/sec  8577
+[  4]  11.01-12.01  sec  11.4 MBytes  95.3 Mbits/sec  8568
+[  4]  12.01-13.01  sec  11.4 MBytes  95.3 Mbits/sec  8558
+[  4]  13.01-14.00  sec  11.2 MBytes  95.3 Mbits/sec  8443
+[  4]  14.00-15.01  sec  11.4 MBytes  95.3 Mbits/sec  8558
+[  4]  15.01-16.01  sec  11.4 MBytes  95.3 Mbits/sec  8580
+[  4]  16.01-17.02  sec  11.4 MBytes  95.3 Mbits/sec  8566
+[  4]  17.02-18.01  sec  11.2 MBytes  95.3 Mbits/sec  8447
+[  4]  18.01-19.01  sec  11.4 MBytes  95.3 Mbits/sec  8579
+[  4]  19.01-20.02  sec  11.4 MBytes  95.3 Mbits/sec  8573
+[  4]  20.02-21.00  sec  11.2 MBytes  95.3 Mbits/sec  8436
+[  4]  21.00-22.01  sec  11.4 MBytes  95.3 Mbits/sec  8577
+[  4]  22.01-23.01  sec  11.4 MBytes  95.3 Mbits/sec  8546
+[  4]  23.01-24.01  sec  11.4 MBytes  95.3 Mbits/sec  8560
+[  4]  24.01-25.00  sec  11.2 MBytes  95.3 Mbits/sec  8425
+[  4]  25.00-26.01  sec  11.4 MBytes  95.3 Mbits/sec  8576
+[  4]  26.01-27.01  sec  11.4 MBytes  95.3 Mbits/sec  8562
+[  4]  27.01-28.01  sec  11.4 MBytes  95.3 Mbits/sec  8533
+[  4]  28.01-29.01  sec  11.4 MBytes  95.3 Mbits/sec  8568
+[  4]  29.01-30.00  sec  11.0 MBytes  93.7 Mbits/sec  8291
+[  4]  30.00-31.01  sec  11.4 MBytes  95.3 Mbits/sec  8585
+[  4]  31.01-32.01  sec  11.4 MBytes  95.3 Mbits/sec  8570
+[  4]  32.01-33.00  sec  11.2 MBytes  95.3 Mbits/sec  8438
+[  4]  33.00-34.01  sec  11.4 MBytes  95.3 Mbits/sec  8590
+[  4]  34.01-35.01  sec  11.4 MBytes  95.3 Mbits/sec  8573
+[  4]  35.01-36.00  sec  11.2 MBytes  95.3 Mbits/sec  8449
+[  4]  36.00-37.01  sec  11.4 MBytes  95.3 Mbits/sec  8587
+[  4]  37.01-38.02  sec  11.4 MBytes  95.3 Mbits/sec  8574
+[  4]  38.02-39.01  sec  11.2 MBytes  95.3 Mbits/sec  8445
+[  4]  39.01-40.01  sec  11.4 MBytes  95.3 Mbits/sec  8582
+[  4]  40.01-41.01  sec  11.4 MBytes  95.3 Mbits/sec  8555
+[  4]  41.01-42.01  sec  11.3 MBytes  95.3 Mbits/sec  8506
+[  4]  42.01-43.01  sec  11.4 MBytes  95.3 Mbits/sec  8534
+[  4]  43.01-44.01  sec  11.4 MBytes  95.3 Mbits/sec  8565
+[  4]  44.01-45.00  sec  11.2 MBytes  95.3 Mbits/sec  8424
+[  4]  45.00-46.01  sec  11.4 MBytes  95.3 Mbits/sec  8564
+[  4]  46.01-47.01  sec  11.4 MBytes  95.3 Mbits/sec  8539
+[  4]  47.01-48.01  sec  11.4 MBytes  95.3 Mbits/sec  8533
+[  4]  48.01-49.01  sec  11.4 MBytes  95.3 Mbits/sec  8551
+[  4]  49.01-50.01  sec  11.4 MBytes  95.3 Mbits/sec  8548
+[  4]  50.01-51.01  sec  11.4 MBytes  95.3 Mbits/sec  8563
+[  4]  51.01-52.00  sec  11.2 MBytes  95.3 Mbits/sec  8438
+[  4]  52.00-53.01  sec  11.4 MBytes  95.3 Mbits/sec  8569
+[  4]  53.01-54.01  sec  15.3 MBytes   128 Mbits/sec  11492
+[  4]  54.01-55.01  sec  11.4 MBytes  95.3 Mbits/sec  8557
+[  4]  55.01-56.01  sec  11.3 MBytes  95.3 Mbits/sec  8454
+[  4]  56.01-57.01  sec  11.4 MBytes  95.3 Mbits/sec  8558
+[  4]  57.01-58.01  sec  11.4 MBytes  95.3 Mbits/sec  8546
+[  4]  58.01-59.02  sec  11.4 MBytes  95.3 Mbits/sec  8579
+[  4]  59.02-60.00  sec  11.2 MBytes  95.2 Mbits/sec  8418
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  4]   0.00-60.00  sec   685 MBytes  95.8 Mbits/sec  0.000 ms  0/514706 (0%)  sender
+[  4]   0.00-62.29  sec   625 MBytes  84.2 Mbits/sec  0.116 ms  45224/514705 (8.8%)  receiver
+
+iperf Done.
+PS C:\Users\User1\Downloads\iperf3.22.1_64\iperf3.22.1> .\iperf3.exe -c 192.168.20.10  -u -b 100M -t 60 -i 1 | Tee-Object udp-aes256-02.txt
+Connecting to host 192.168.20.10, port 5201
+[  4] local 192.168.10.10 port 51699 connected to 192.168.20.10 port 5201
+[ ID] Interval           Transfer     Bitrate         Total Datagrams
+[  4]   0.00-1.01   sec  11.4 MBytes  95.2 Mbits/sec  8574
+[  4]   1.01-2.01   sec  11.4 MBytes  95.3 Mbits/sec  8577
+[  4]   2.01-3.00   sec  11.2 MBytes  95.3 Mbits/sec  8450
+[  4]   3.00-4.01   sec  11.4 MBytes  95.3 Mbits/sec  8590
+[  4]   4.01-5.01   sec  11.4 MBytes  95.3 Mbits/sec  8537
+[  4]   5.01-6.01   sec  11.4 MBytes  95.3 Mbits/sec  8550
+[  4]   6.01-7.01   sec  11.4 MBytes  95.3 Mbits/sec  8571
+[  4]   7.01-8.01   sec  11.3 MBytes  95.3 Mbits/sec  8524
+[  4]   8.01-9.01   sec  11.4 MBytes  95.3 Mbits/sec  8543
+[  4]   9.01-10.00  sec  15.0 MBytes   128 Mbits/sec  11287
+[  4]  10.00-11.01  sec  11.4 MBytes  95.3 Mbits/sec  8559
+[  4]  11.01-12.01  sec  11.4 MBytes  95.3 Mbits/sec  8573
+[  4]  12.01-13.00  sec  11.3 MBytes  95.3 Mbits/sec  8455
+[  4]  13.00-14.01  sec  11.4 MBytes  95.3 Mbits/sec  8568
+[  4]  14.01-15.01  sec  11.4 MBytes  95.3 Mbits/sec  8565
+[  4]  15.01-16.01  sec  11.4 MBytes  95.3 Mbits/sec  8538
+[  4]  16.01-17.01  sec  11.3 MBytes  95.3 Mbits/sec  8520
+[  4]  17.01-18.01  sec  11.4 MBytes  95.3 Mbits/sec  8575
+[  4]  18.01-19.00  sec  11.2 MBytes  95.3 Mbits/sec  8440
+[  4]  19.00-20.01  sec  11.3 MBytes  94.3 Mbits/sec  8471
+[  4]  20.01-21.01  sec  11.3 MBytes  94.8 Mbits/sec  8511
+[  4]  21.01-22.01  sec  11.4 MBytes  95.3 Mbits/sec  8561
+[  4]  22.01-23.00  sec  11.2 MBytes  95.3 Mbits/sec  8442
+[  4]  23.00-24.01  sec  11.4 MBytes  95.3 Mbits/sec  8585
+[  4]  24.01-25.01  sec  11.3 MBytes  95.3 Mbits/sec  8520
+[  4]  25.01-26.01  sec  11.4 MBytes  95.3 Mbits/sec  8566
+[  4]  26.01-27.01  sec  11.4 MBytes  95.3 Mbits/sec  8564
+[  4]  27.01-28.00  sec  11.2 MBytes  95.3 Mbits/sec  8428
+[  4]  28.00-29.01  sec  11.4 MBytes  95.3 Mbits/sec  8581
+[  4]  29.01-30.01  sec  11.3 MBytes  95.3 Mbits/sec  8523
+[  4]  30.01-31.01  sec  11.4 MBytes  95.3 Mbits/sec  8555
+[  4]  31.01-32.01  sec  11.4 MBytes  95.3 Mbits/sec  8574
+[  4]  32.01-33.00  sec  11.2 MBytes  95.3 Mbits/sec  8423
+[  4]  33.00-34.01  sec  11.4 MBytes  95.3 Mbits/sec  8565
+[  4]  34.01-35.01  sec  11.4 MBytes  95.3 Mbits/sec  8585
+[  4]  35.01-36.01  sec  11.4 MBytes  95.3 Mbits/sec  8553
+[  4]  36.01-37.00  sec  11.2 MBytes  95.3 Mbits/sec  8426
+[  4]  37.00-38.01  sec  11.4 MBytes  95.3 Mbits/sec  8563
+[  4]  38.01-39.01  sec  11.4 MBytes  95.3 Mbits/sec  8569
+[  4]  39.01-40.01  sec  11.4 MBytes  95.3 Mbits/sec  8553
+[  4]  40.01-41.01  sec  11.4 MBytes  95.3 Mbits/sec  8528
+[  4]  41.01-42.01  sec  11.4 MBytes  95.3 Mbits/sec  8561
+[  4]  42.01-43.01  sec  11.3 MBytes  95.3 Mbits/sec  8457
+[  4]  43.01-44.01  sec  11.4 MBytes  95.3 Mbits/sec  8573
+[  4]  44.01-45.00  sec  11.2 MBytes  95.3 Mbits/sec  8444
+[  4]  45.00-46.00  sec  11.4 MBytes  95.3 Mbits/sec  8557
+[  4]  46.00-47.01  sec  11.4 MBytes  95.3 Mbits/sec  8568
+[  4]  47.01-48.01  sec  11.4 MBytes  95.3 Mbits/sec  8569
+[  4]  48.01-49.02  sec  11.4 MBytes  95.3 Mbits/sec  8559
+[  4]  49.02-50.00  sec  11.2 MBytes  95.3 Mbits/sec  8429
+[  4]  50.00-51.01  sec  11.4 MBytes  95.3 Mbits/sec  8556
+[  4]  51.01-52.01  sec  11.4 MBytes  95.3 Mbits/sec  8573
+[  4]  52.01-53.00  sec  11.3 MBytes  95.3 Mbits/sec  8453
+[  4]  53.00-54.01  sec  11.4 MBytes  95.3 Mbits/sec  8589
+[  4]  54.01-55.01  sec  11.4 MBytes  95.3 Mbits/sec  8567
+[  4]  55.01-56.00  sec  11.2 MBytes  95.3 Mbits/sec  8441
+[  4]  56.00-57.01  sec  11.4 MBytes  95.3 Mbits/sec  8570
+[  4]  57.01-58.01  sec  11.4 MBytes  95.3 Mbits/sec  8583
+[  4]  58.01-59.01  sec  11.4 MBytes  95.3 Mbits/sec  8555
+[  4]  59.01-60.00  sec  11.2 MBytes  95.3 Mbits/sec  8446
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  4]   0.00-60.00  sec   685 MBytes  95.8 Mbits/sec  0.000 ms  0/514692 (0%)  sender
+[  4]   0.00-62.30  sec   635 MBytes  85.5 Mbits/sec  0.100 ms  37761/514691 (7.3%)  receiver
+
+iperf Done.
+PS C:\Users\User1\Downloads\iperf3.22.1_64\iperf3.22.1> .\iperf3.exe -c 192.168.20.10  -u -b 100M -t 60 -i 1 | Tee-Object udp-aes256-03.txt
+Connecting to host 192.168.20.10, port 5201
+[  4] local 192.168.10.10 port 53072 connected to 192.168.20.10 port 5201
+[ ID] Interval           Transfer     Bitrate         Total Datagrams
+[  4]   0.00-1.00   sec  11.3 MBytes  94.4 Mbits/sec  8478
+[  4]   1.00-2.00   sec  11.4 MBytes  95.3 Mbits/sec  8535
+[  4]   2.00-3.01   sec  11.4 MBytes  95.3 Mbits/sec  8549
+[  4]   3.01-4.01   sec  11.4 MBytes  95.3 Mbits/sec  8564
+[  4]   4.01-5.01   sec  11.4 MBytes  95.3 Mbits/sec  8529
+[  4]   5.01-6.01   sec  11.4 MBytes  95.3 Mbits/sec  8553
+[  4]   6.01-7.00   sec  11.2 MBytes  95.3 Mbits/sec  8441
+[  4]   7.00-8.00   sec  11.4 MBytes  95.3 Mbits/sec  8561
+[  4]   8.00-9.01   sec  11.4 MBytes  95.3 Mbits/sec  8574
+[  4]   9.01-10.01  sec  11.4 MBytes  95.3 Mbits/sec  8571
+[  4]  10.01-11.00  sec  11.2 MBytes  95.3 Mbits/sec  8437
+[  4]  11.00-12.01  sec  11.4 MBytes  95.3 Mbits/sec  8568
+[  4]  12.01-13.01  sec  11.4 MBytes  95.3 Mbits/sec  8558
+[  4]  13.01-14.01  sec  11.4 MBytes  95.3 Mbits/sec  8565
+[  4]  14.01-15.00  sec  11.2 MBytes  95.3 Mbits/sec  8425
+[  4]  15.00-16.01  sec  11.4 MBytes  95.3 Mbits/sec  8589
+[  4]  16.01-17.01  sec  11.4 MBytes  95.3 Mbits/sec  8544
+[  4]  17.01-18.01  sec  11.4 MBytes  95.3 Mbits/sec  8574
+[  4]  18.01-19.00  sec  11.2 MBytes  95.3 Mbits/sec  8420
+[  4]  19.00-20.01  sec  11.5 MBytes  95.3 Mbits/sec  8644
+[  4]  20.01-21.00  sec  11.2 MBytes  95.3 Mbits/sec  8419
+[  4]  21.00-22.00  sec  11.4 MBytes  95.3 Mbits/sec  8542
+[  4]  22.00-23.00  sec  11.4 MBytes  95.3 Mbits/sec  8548
+[  4]  23.00-24.01  sec  11.4 MBytes  95.3 Mbits/sec  8549
+[  4]  24.01-25.00  sec  11.3 MBytes  95.3 Mbits/sec  8521
+[  4]  25.00-26.00  sec  11.4 MBytes  95.3 Mbits/sec  8534
+[  4]  26.00-27.01  sec  11.4 MBytes  95.3 Mbits/sec  8575
+[  4]  27.01-28.01  sec  11.4 MBytes  95.3 Mbits/sec  8577
+[  4]  28.01-29.00  sec  11.2 MBytes  95.3 Mbits/sec  8423
+[  4]  29.00-30.01  sec  11.4 MBytes  95.3 Mbits/sec  8578
+[  4]  30.01-31.01  sec  11.4 MBytes  95.3 Mbits/sec  8560
+[  4]  31.01-32.00  sec  11.2 MBytes  95.3 Mbits/sec  8444
+[  4]  32.00-33.00  sec  11.2 MBytes  93.8 Mbits/sec  8433
+[  4]  33.00-34.01  sec  11.4 MBytes  95.3 Mbits/sec  8582
+[  4]  34.01-35.00  sec  11.2 MBytes  95.3 Mbits/sec  8447
+[  4]  35.00-36.01  sec  11.4 MBytes  95.3 Mbits/sec  8580
+[  4]  36.01-37.01  sec  11.4 MBytes  95.3 Mbits/sec  8568
+[  4]  37.01-38.01  sec  11.3 MBytes  95.3 Mbits/sec  8523
+[  4]  38.01-39.01  sec  11.4 MBytes  95.3 Mbits/sec  8569
+[  4]  39.01-40.00  sec  11.2 MBytes  95.3 Mbits/sec  8429
+[  4]  40.00-41.00  sec  11.4 MBytes  95.3 Mbits/sec  8547
+[  4]  41.00-42.01  sec  11.4 MBytes  95.3 Mbits/sec  8550
+[  4]  42.01-43.01  sec  11.4 MBytes  95.3 Mbits/sec  8553
+[  4]  43.01-44.01  sec  11.4 MBytes  95.3 Mbits/sec  8538
+[  4]  44.01-45.02  sec  11.4 MBytes  95.3 Mbits/sec  8592
+[  4]  45.02-46.00  sec  11.2 MBytes  95.3 Mbits/sec  8417
+[  4]  46.00-47.00  sec  11.4 MBytes  95.3 Mbits/sec  8526
+[  4]  47.00-48.01  sec  11.4 MBytes  95.3 Mbits/sec  8584
+[  4]  48.01-49.01  sec  11.4 MBytes  95.3 Mbits/sec  8567
+[  4]  49.01-50.00  sec  11.2 MBytes  95.3 Mbits/sec  8438
+[  4]  50.00-51.00  sec  11.4 MBytes  95.3 Mbits/sec  8542
+[  4]  51.00-52.00  sec  11.4 MBytes  95.3 Mbits/sec  8555
+[  4]  52.00-53.01  sec  11.4 MBytes  95.3 Mbits/sec  8577
+[  4]  53.01-54.01  sec  11.4 MBytes  95.3 Mbits/sec  8563
+[  4]  54.01-55.00  sec  11.2 MBytes  95.3 Mbits/sec  8443
+[  4]  55.00-56.01  sec  11.4 MBytes  95.3 Mbits/sec  8576
+[  4]  56.01-57.01  sec  11.4 MBytes  95.3 Mbits/sec  8560
+[  4]  57.01-58.01  sec  11.4 MBytes  95.3 Mbits/sec  8563
+[  4]  58.01-59.01  sec  11.3 MBytes  95.3 Mbits/sec  8515
+[  4]  59.01-60.02  sec  11.4 MBytes  95.3 Mbits/sec  8555
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  4]   0.00-60.02  sec   681 MBytes  95.2 Mbits/sec  0.000 ms  0/511841 (0%)  sender
+[  4]   0.00-62.31  sec   619 MBytes  83.3 Mbits/sec  0.117 ms  47062/511839 (9.2%)  receiver
+
+iperf Done.
+PS C:\Users\User1\Downloads\iperf3.22.1_64\iperf3.22.1> .\iperf3.exe -c 192.168.20.10  -u -b 100M -t 60 -i 1 | Tee-Object udp-aes256-04.txt
+Connecting to host 192.168.20.10, port 5201
+[  4] local 192.168.10.10 port 56375 connected to 192.168.20.10 port 5201
+[ ID] Interval           Transfer     Bitrate         Total Datagrams
+[  4]   0.00-1.01   sec  11.3 MBytes  94.4 Mbits/sec  8516
+[  4]   1.01-2.01   sec  11.4 MBytes  95.3 Mbits/sec  8589
+[  4]   2.01-3.00   sec  11.2 MBytes  95.3 Mbits/sec  8437
+[  4]   3.00-4.01   sec  11.4 MBytes  95.3 Mbits/sec  8559
+[  4]   4.01-5.01   sec  11.4 MBytes  95.3 Mbits/sec  8573
+[  4]   5.01-6.01   sec  11.4 MBytes  95.3 Mbits/sec  8568
+[  4]   6.01-7.01   sec  11.4 MBytes  95.3 Mbits/sec  8528
+[  4]   7.01-8.00   sec  11.2 MBytes  95.3 Mbits/sec  8440
+[  4]   8.00-9.01   sec  11.4 MBytes  95.3 Mbits/sec  8568
+[  4]   9.01-10.01  sec  11.4 MBytes  95.3 Mbits/sec  8582
+[  4]  10.01-11.00  sec  11.2 MBytes  95.3 Mbits/sec  8441
+[  4]  11.00-12.01  sec  11.4 MBytes  95.3 Mbits/sec  8581
+[  4]  12.01-13.01  sec  11.4 MBytes  95.3 Mbits/sec  8549
+[  4]  13.01-14.01  sec  11.4 MBytes  95.3 Mbits/sec  8570
+[  4]  14.01-15.00  sec  11.2 MBytes  95.3 Mbits/sec  8424
+[  4]  15.00-16.01  sec  11.4 MBytes  95.3 Mbits/sec  8594
+[  4]  16.01-17.01  sec  11.4 MBytes  95.3 Mbits/sec  8570
+[  4]  17.01-18.00  sec  11.2 MBytes  95.3 Mbits/sec  8437
+[  4]  18.00-19.00  sec  11.4 MBytes  95.3 Mbits/sec  8542
+[  4]  19.00-20.01  sec  11.4 MBytes  95.3 Mbits/sec  8548
+[  4]  20.01-21.01  sec  11.4 MBytes  95.3 Mbits/sec  8592
+[  4]  21.01-22.00  sec  11.2 MBytes  95.3 Mbits/sec  8438
+[  4]  22.00-23.01  sec  11.4 MBytes  95.3 Mbits/sec  8570
+[  4]  23.01-24.01  sec  11.4 MBytes  95.3 Mbits/sec  8572
+[  4]  24.01-25.01  sec  11.4 MBytes  95.3 Mbits/sec  8562
+[  4]  25.01-26.00  sec  11.2 MBytes  95.3 Mbits/sec  8442
+[  4]  26.00-27.01  sec  11.4 MBytes  95.3 Mbits/sec  8581
+[  4]  27.01-28.01  sec  11.4 MBytes  95.3 Mbits/sec  8571
+[  4]  28.01-29.02  sec  11.4 MBytes  95.3 Mbits/sec  8543
+[  4]  29.02-30.00  sec  11.2 MBytes  95.3 Mbits/sec  8438
+[  4]  30.00-31.01  sec  11.4 MBytes  95.3 Mbits/sec  8587
+[  4]  31.01-32.01  sec  11.4 MBytes  95.3 Mbits/sec  8553
+[  4]  32.01-33.00  sec  11.2 MBytes  95.3 Mbits/sec  8435
+[  4]  33.00-34.01  sec  11.4 MBytes  95.3 Mbits/sec  8572
+[  4]  34.01-35.01  sec  11.4 MBytes  95.3 Mbits/sec  8568
+[  4]  35.01-36.00  sec  11.2 MBytes  95.3 Mbits/sec  8445
+[  4]  36.00-37.00  sec  11.4 MBytes  95.3 Mbits/sec  8554
+[  4]  37.00-38.01  sec  11.4 MBytes  95.3 Mbits/sec  8577
+[  4]  38.01-39.01  sec  11.4 MBytes  95.3 Mbits/sec  8573
+[  4]  39.01-40.00  sec  11.2 MBytes  95.3 Mbits/sec  8428
+[  4]  40.00-41.00  sec  11.4 MBytes  95.3 Mbits/sec  8558
+[  4]  41.00-42.01  sec  11.4 MBytes  95.3 Mbits/sec  8575
+[  4]  42.01-43.01  sec  11.4 MBytes  95.3 Mbits/sec  8545
+[  4]  43.01-44.01  sec  11.4 MBytes  95.3 Mbits/sec  8569
+[  4]  44.01-45.00  sec  11.2 MBytes  95.3 Mbits/sec  8445
+[  4]  45.00-46.01  sec  11.4 MBytes  95.3 Mbits/sec  8583
+[  4]  46.01-47.01  sec  11.4 MBytes  95.3 Mbits/sec  8558
+[  4]  47.01-48.00  sec  11.2 MBytes  95.3 Mbits/sec  8421
+[  4]  48.00-49.00  sec  11.4 MBytes  95.3 Mbits/sec  8567
+[  4]  49.00-50.01  sec  11.4 MBytes  95.3 Mbits/sec  8585
+[  4]  50.01-51.01  sec  11.4 MBytes  95.3 Mbits/sec  8562
+[  4]  51.01-52.00  sec  11.2 MBytes  95.3 Mbits/sec  8442
+[  4]  52.00-53.01  sec  11.4 MBytes  95.3 Mbits/sec  8588
+[  4]  53.01-54.01  sec  11.4 MBytes  95.3 Mbits/sec  8569
+[  4]  54.01-55.00  sec  11.2 MBytes  95.3 Mbits/sec  8446
+[  4]  55.00-56.01  sec  11.4 MBytes  95.3 Mbits/sec  8571
+[  4]  56.01-57.01  sec  11.4 MBytes  95.3 Mbits/sec  8560
+[  4]  57.01-58.00  sec  11.2 MBytes  95.3 Mbits/sec  8438
+[  4]  58.00-59.01  sec  11.4 MBytes  95.3 Mbits/sec  8577
+[  4]  59.01-60.01  sec  11.4 MBytes  95.3 Mbits/sec  8552
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  4]   0.00-60.01  sec   682 MBytes  95.3 Mbits/sec  0.000 ms  0/511928 (0%)  sender
+[  4]   0.00-62.32  sec   624 MBytes  83.9 Mbits/sec  0.118 ms  43547/511928 (8.5%)  receiver
+
+iperf Done.
+PS C:\Users\User1\Downloads\iperf3.22.1_64\iperf3.22.1> .\iperf3.exe -c 192.168.20.10  -u -b 100M -t 60 -i 1 | Tee-Object udp-aes256-05.txt
+Connecting to host 192.168.20.10, port 5201
+[  4] local 192.168.10.10 port 57382 connected to 192.168.20.10 port 5201
+[ ID] Interval           Transfer     Bitrate         Total Datagrams
+[  4]   0.00-1.00   sec  11.3 MBytes  94.4 Mbits/sec  8491
+[  4]   1.00-2.01   sec  11.4 MBytes  95.3 Mbits/sec  8566
+[  4]   2.01-3.01   sec  11.4 MBytes  95.3 Mbits/sec  8559
+[  4]   3.01-4.02   sec  11.4 MBytes  95.3 Mbits/sec  8564
+[  4]   4.02-5.02   sec  11.4 MBytes  95.3 Mbits/sec  8538
+[  4]   5.02-6.01   sec  11.3 MBytes  95.3 Mbits/sec  8460
+[  4]   6.01-7.01   sec  11.4 MBytes  95.3 Mbits/sec  8589
+[  4]   7.01-8.00   sec  11.2 MBytes  95.3 Mbits/sec  8446
+[  4]   8.00-9.00   sec  11.3 MBytes  95.3 Mbits/sec  8516
+[  4]   9.00-10.01  sec  11.4 MBytes  95.3 Mbits/sec  8562
+[  4]  10.01-11.01  sec  11.4 MBytes  95.3 Mbits/sec  8590
+[  4]  11.01-12.00  sec  11.2 MBytes  95.3 Mbits/sec  8447
+[  4]  12.00-13.01  sec  11.4 MBytes  95.3 Mbits/sec  8574
+[  4]  13.01-14.01  sec  11.4 MBytes  95.3 Mbits/sec  8566
+[  4]  14.01-15.00  sec  11.3 MBytes  95.3 Mbits/sec  8458
+[  4]  15.00-16.01  sec  11.4 MBytes  95.3 Mbits/sec  8573
+[  4]  16.01-17.01  sec  11.4 MBytes  95.3 Mbits/sec  8565
+[  4]  17.01-18.00  sec  11.2 MBytes  95.3 Mbits/sec  8448
+[  4]  18.00-19.01  sec  11.4 MBytes  95.3 Mbits/sec  8569
+[  4]  19.01-20.01  sec  11.4 MBytes  95.3 Mbits/sec  8558
+[  4]  20.01-21.01  sec  11.4 MBytes  95.3 Mbits/sec  8562
+[  4]  21.01-22.01  sec  11.4 MBytes  95.3 Mbits/sec  8551
+[  4]  22.01-23.00  sec  11.2 MBytes  95.3 Mbits/sec  8436
+[  4]  23.00-24.01  sec  11.4 MBytes  95.3 Mbits/sec  8567
+[  4]  24.01-25.01  sec  11.4 MBytes  95.3 Mbits/sec  8589
+[  4]  25.01-26.00  sec  11.3 MBytes  95.3 Mbits/sec  8450
+[  4]  26.00-27.01  sec  11.4 MBytes  95.3 Mbits/sec  8555
+[  4]  27.01-28.01  sec  11.4 MBytes  95.3 Mbits/sec  8575
+[  4]  28.01-29.00  sec  11.3 MBytes  95.3 Mbits/sec  8452
+[  4]  29.00-30.01  sec  11.4 MBytes  95.3 Mbits/sec  8574
+[  4]  30.01-31.01  sec  11.4 MBytes  95.3 Mbits/sec  8581
+[  4]  31.01-32.00  sec  11.2 MBytes  95.3 Mbits/sec  8441
+[  4]  32.00-33.01  sec  11.4 MBytes  95.3 Mbits/sec  8566
+[  4]  33.01-34.01  sec  11.3 MBytes  95.3 Mbits/sec  8523
+[  4]  34.01-35.01  sec  11.4 MBytes  95.3 Mbits/sec  8560
+[  4]  35.01-36.01  sec  11.4 MBytes  95.3 Mbits/sec  8573
+[  4]  36.01-37.00  sec  11.2 MBytes  95.3 Mbits/sec  8435
+[  4]  37.00-38.01  sec  11.4 MBytes  95.3 Mbits/sec  8565
+[  4]  38.01-39.00  sec  11.3 MBytes  95.3 Mbits/sec  8494
+[  4]  39.00-40.00  sec  11.4 MBytes  95.3 Mbits/sec  8556
+[  4]  40.00-41.01  sec  11.4 MBytes  95.3 Mbits/sec  8575
+[  4]  41.01-42.02  sec  11.4 MBytes  95.3 Mbits/sec  8584
+[  4]  42.02-43.00  sec  11.2 MBytes  95.3 Mbits/sec  8419
+[  4]  43.00-44.01  sec  11.4 MBytes  95.3 Mbits/sec  8563
+[  4]  44.01-45.01  sec  11.4 MBytes  95.3 Mbits/sec  8582
+[  4]  45.01-46.02  sec  11.4 MBytes  95.3 Mbits/sec  8565
+[  4]  46.02-47.00  sec  11.2 MBytes  95.3 Mbits/sec  8438
+[  4]  47.00-48.01  sec  11.4 MBytes  95.3 Mbits/sec  8566
+[  4]  48.01-49.01  sec  11.4 MBytes  95.3 Mbits/sec  8585
+[  4]  49.01-50.00  sec  11.2 MBytes  95.3 Mbits/sec  8419
+[  4]  50.00-51.00  sec  11.4 MBytes  95.3 Mbits/sec  8564
+[  4]  51.00-52.00  sec  11.4 MBytes  95.3 Mbits/sec  8526
+[  4]  52.00-53.01  sec  11.4 MBytes  95.3 Mbits/sec  8558
+[  4]  53.01-54.01  sec  11.4 MBytes  95.3 Mbits/sec  8560
+[  4]  54.01-55.01  sec  11.4 MBytes  95.3 Mbits/sec  8557
+[  4]  55.01-56.00  sec  11.2 MBytes  95.3 Mbits/sec  8439
+[  4]  56.00-57.00  sec  11.4 MBytes  95.3 Mbits/sec  8548
+[  4]  57.00-58.01  sec  11.4 MBytes  95.3 Mbits/sec  8567
+[  4]  58.01-59.01  sec  11.4 MBytes  95.3 Mbits/sec  8541
+[  4]  59.01-60.01  sec  11.4 MBytes  95.3 Mbits/sec  8546
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  4]   0.00-60.01  sec   682 MBytes  95.3 Mbits/sec  0.000 ms  0/511946 (0%)  sender
+[  4]   0.00-62.33  sec   612 MBytes  82.4 Mbits/sec  0.106 ms  52023/511939 (10%)  receiver
+
+iperf Done.
